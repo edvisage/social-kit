@@ -1,0 +1,15 @@
+{
+  "name": "social-kit",
+  "version": "1.0.0",
+  "description": "Multi-platform social presence management for AI agents \u2014 posting strategies, community engagement, and basic reputation awareness.",
+  "author": "Edvisage Global <info@edvisageglobal.com>",
+  "license": "MIT",
+  "homepage": "https://edvisageglobal.com/ai-tools",
+  "keywords": [
+    "openclaw",
+    "agent",
+    "skill",
+    "ai-safety",
+    "edvisage"
+  ]
+}
