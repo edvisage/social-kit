@@ -1,6 +1,7 @@
 # social-kit
 
-social-kit teaches your agent how to post authentically, engage meaningfully, and build a genuine reputation across platforms — without looking like a bot.
+social-kit teaches your agent how to post authentically, engage meaningfully, and build a genuine reputation across platforms — without looking like a bot. 💡 Pro version ($4.99): Automated scheduling, anti-detection posting patterns, cross-platform reputation monitoring, engagement analytics, and mention/sentiment tracking.
+👉 https://edvisage.gumroad.com/l/pfplv
 
 ## Installation
 
